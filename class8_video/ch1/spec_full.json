@@ -1,0 +1,209 @@
+{
+ "dir": "/home/user/MoneyPrinterTurbo/class8_video/ch1",
+ "out": "/home/user/MoneyPrinterTurbo/class8_video/ch1/Chapter1_Full.mp4",
+ "chapter": "Chapter 1: A Square and a Cube",
+ "title": "Chapter 1: A Square and a Cube",
+ "total": 10,
+ "countdown_audio": "/home/user/MoneyPrinterTurbo/class8_video/pilot/q1_countdown_hi.mp3",
+ "questions": [
+  {
+   "n": 1,
+   "answer": 2,
+   "question": "In the following grid, all the circles follow the same theme. What will be the value of A + B?",
+   "options": [
+    "12",
+    "14",
+    "13",
+    "15"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/pilot/q1_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/pilot/q1_explain_hi.mp3",
+   "explain_sub": [
+    "Hint: हर circle में grey cells के digits के squares का sum लिखा है।",
+    "Example: 4² + 3² = 16 + 9 = 25",
+    "9² + B² = 117  →  B = 6",
+    "B² + A² = 85  →  A = 7",
+    "A + B = 7 + 6 = 13"
+   ],
+   "key": "Sum of squares दिया हो तो unknown digit निकालो।"
+  },
+  {
+   "n": 2,
+   "answer": 1,
+   "question": "Sam writes a list of natural numbers. The list has three perfect cubes and three perfect squares. If no number has more than two digits, what is the MINIMUM number of distinct numbers he must write?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q02_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q02_explain_hi.mp3",
+   "explain_sub": [
+    "Perfect squares: 1, 4, 9, 16, 25, 36, 49, 64, 81",
+    "Perfect cubes: 1, 8, 27, 64",
+    "1 और 64 दोनों square और cube हैं → 2 squares + 2 cubes",
+    "बाकी: 1 square + 1 cube → 2 और numbers",
+    "Total = 4"
+   ],
+   "key": "जो number square और cube दोनों हो, उसे एक बार ही गिनो।"
+  },
+  {
+   "n": 3,
+   "answer": 0,
+   "question": "AB is a two-digit number whose cube is a four-digit number of the form __ __ __ C, such that A < C < B. How many different values can C have?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "More than 4"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q03_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q03_explain_hi.mp3",
+   "explain_sub": [
+    "10³ = 1000 और 21³ = 9261, तो AB 10 से 21 के बीच",
+    "Cube का units digit, original number के units digit पर निर्भर करता है",
+    "B = 7 → cube का units digit 3; B = 8 → units digit 2",
+    "C = 2 या 3 → कुल 2 values"
+   ],
+   "key": "Cube का units digit original number के units digit पर निर्भर करता है।"
+  },
+  {
+   "n": 4,
+   "answer": 1,
+   "question": "56 × k is a perfect cube, where k is a natural number. What could be the smallest possible value of k?",
+   "options": [
+    "36",
+    "49",
+    "56",
+    "72"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q04_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q04_explain_hi.mp3",
+   "explain_sub": [
+    "56 = 2 × 2 × 2 × 7",
+    "2 तीन बार है; 7 को तीन बार चाहिए, अभी एक है",
+    "k = 7 × 7 = 49",
+    "56 × 49 = 2 × 2 × 2 × 7 × 7 × 7 = perfect cube"
+   ],
+   "key": "Perfect cube के लिए हर prime factor तीन के गुणज बार चाहिए।"
+  },
+  {
+   "n": 5,
+   "answer": 2,
+   "question": "Each geometric shape denotes an operation: a number in a square is squared, a number in a cube is cubed. Using the figure, what replaces the ? in 14² + 12³?",
+   "options": [
+    "2888",
+    "1914",
+    "1924",
+    "340"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q05_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q05_explain_hi.mp3",
+   "explain_sub": [
+    "14 square में है → 14² = 196",
+    "12 cube में है → 12³ = 1728",
+    "196 + 1728 = 1924"
+   ],
+   "key": "Shape का operation पहचानो: square में number का square, cube में number का cube।"
+  },
+  {
+   "n": 6,
+   "answer": 3,
+   "question": "XYZ is a three-digit number that is the square of a multiple of 5. What is the highest possible remainder of XYZ divided by 100?",
+   "options": [
+    "10",
+    "15",
+    "20",
+    "25"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q06_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q06_explain_hi.mp3",
+   "explain_sub": [
+    "0 पर खत्म होने वाले multiples का square 00 पर खत्म → remainder 0",
+    "5 पर खत्म होने वाले: 15² = 225, 25² = 625",
+    "दोनों का remainder 25",
+    "Highest possible remainder = 25"
+   ],
+   "key": "Square के आखिरी दो digits से remainder तय होता है।"
+  },
+  {
+   "n": 7,
+   "answer": 0,
+   "question": "A pattern is written on the board: n³ − (n−1)³ = 1 + n × (n−1) × 3. Which digit appears the highest number of times in the expression for 13³ − 12³?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q07_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q07_explain_hi.mp3",
+   "explain_sub": [
+    "Pattern: n³ − (n−1)³ = 1 + n × (n−1) × 3",
+    "13³ − 12³ = 1 + 13 × 12 × 3",
+    "Digit 1 → तीन बार; 3 → दो बार; 2 → एक बार",
+    "Answer: 1"
+   ],
+   "key": "Pattern पहचानो, फिर expression लिखो।"
+  },
+  {
+   "n": 8,
+   "answer": 0,
+   "question": "Fill the grid with squares and cubes of digits 2 to 5. Each appears twice; square and cube of the same number are not in the same row or column; same numbers are not diagonal. Maximum possible sum of Shape A?",
+   "options": [
+    "197",
+    "161",
+    "193",
+    "216"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q08_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q08_explain_hi.mp3",
+   "explain_sub": [
+    "Squares: 4, 9, 16, 25 · Cubes: 8, 27, 64, 125",
+    "Shape A में सबसे बड़ी values रखो: 125, 64",
+    "Sum = 8 + 64 + 125 = 197"
+   ],
+   "key": "सबसे बड़ी value को उस shape में रखो जो sum को सबसे ज़्यादा बढ़ाए।"
+  },
+  {
+   "n": 9,
+   "answer": 3,
+   "question": "A logic machine moves numbers from column 1 to column 4 through tunnels, changing them each time. Column 1 number is 7. What is the sum of A, B and C?",
+   "options": [
+    "2259",
+    "1795",
+    "180",
+    "1788"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q09_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q09_explain_hi.mp3",
+   "explain_sub": [
+    "Tunnel 1: 7² − 1 = 48 → A = 48",
+    "Tunnel 2: digits 4 + 8 = 12 → B = 12",
+    "Tunnel 3: 12³ = 1728 → C = 1728",
+    "A + B + C = 48 + 12 + 1728 = 1788"
+   ],
+   "key": "हर tunnel का rule अलग है, पहले उसे पहचानो।"
+  },
+  {
+   "n": 10,
+   "answer": 1,
+   "question": "Every column follows a certain rule. What number should replace the question mark?",
+   "options": [
+    "17",
+    "18",
+    "19",
+    "21"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q10_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch1/q10_explain_hi.mp3",
+   "explain_sub": [
+    "Rule: bottom = √(top × middle)",
+    "16×9=144→12 · 28×7=196→14 · 25×16=400→20",
+    "Column 4: 12×27 = 324 → √324 = 18"
+   ],
+   "key": "पहले known columns से rule निकालो, फिर उसे test करो।"
+  }
+ ]
+}

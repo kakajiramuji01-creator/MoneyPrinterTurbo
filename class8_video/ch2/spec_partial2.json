@@ -1,0 +1,163 @@
+{
+ "dir": "/home/user/MoneyPrinterTurbo/class8_video/ch2",
+ "out": "/home/user/MoneyPrinterTurbo/class8_video/ch2/Chapter2_Partial_8of10.mp4",
+ "chapter": "Chapter 2: Power Play",
+ "title": "Chapter 2: Power Play",
+ "total": 10,
+ "countdown_audio": "/home/user/MoneyPrinterTurbo/class8_video/pilot/q1_countdown_hi.mp3",
+ "questions": [
+  {
+   "n": 1,
+   "answer": 2,
+   "question": "Each term is in exponential form: 4³, 2⁴, 3³, 4⁴, 5², 3⁶. After arranging them in ascending order, how many terms remain in the same position?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q01_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q01_explain_hi.mp3",
+   "explain_sub": [
+    "Values: 64, 16, 27, 256, 25, 729",
+    "Ascending: 16, 25, 27, 64, 256, 729",
+    "Position 3 (27) and position 6 (729) match → 2"
+   ],
+   "key": "Terms को पहले उनकी value में बदलो, फिर order मिलाओ।"
+  },
+  {
+   "n": 2,
+   "answer": 1,
+   "question": "What comes in place of the question mark in the series: 6, 26, 126, 626, ?",
+   "options": [
+    "3125",
+    "3126",
+    "926",
+    "916"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q02_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q02_explain_hi.mp3",
+   "explain_sub": [
+    "6 = 5¹+1, 26 = 5²+1, 126 = 5³+1, 626 = 5⁴+1",
+    "Next: 5⁵ + 1 = 3125 + 1 = 3126"
+   ],
+   "key": "Series का pattern: हर term = power of 5 plus 1।"
+  },
+  {
+   "n": 3,
+   "answer": 1,
+   "question": "A team of four is formed from A, B, C, D, E, F, G. A and B cannot be together, but at least one must be included. C-D both or none; E-F both or none. How many different teams?",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "6"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q03_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q03_explain_hi.mp3",
+   "explain_sub": [
+    "A या B में से एक ज़रूर",
+    "C-D या E-F की जोड़ी",
+    "चौथा सदस्य हमेशा G",
+    "ACDG, AEFG, BCDG, BEFG → 4"
+   ],
+   "key": "Conditions को जोड़ियों में बांटो, फिर गिनो।"
+  },
+  {
+   "n": 4,
+   "answer": 1,
+   "question": "X, Y, Z are single digits. XY is a two-digit number. If 4000 < (XY)^Z < 5000, what is the minimum possible value of XY?",
+   "options": [
+    "10",
+    "16",
+    "17",
+    "15"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q04_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q04_explain_hi.mp3",
+   "explain_sub": [
+    "Z = 4: 10⁴ = 10000 (too big)",
+    "Z = 3: 15³ = 3375 (too small)",
+    "16³ = 4096 → fits",
+    "Minimum XY = 16"
+   ],
+   "key": "Power बड़ा हो तो base छोटा रखो, और range में फिट होने वाला number चुनो।"
+  },
+  {
+   "n": 7,
+   "answer": 2,
+   "question": "How many possible combinations of one owl and one tree can be made from 3 owls and 5 trees?",
+   "options": [
+    "9",
+    "10",
+    "15",
+    "16"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q07_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q07_explain_hi.mp3",
+   "explain_sub": [
+    "Each owl with 5 trees",
+    "3 × 5 = 15"
+   ],
+   "key": "Combinations = पहला × दूसरा।"
+  },
+  {
+   "n": 8,
+   "answer": 1,
+   "question": "Sam has ₹4000 in coins. Each of the ₹1, ₹2 and ₹5 denominations is at least ₹1000. At most, how many ₹10 coins can he have?",
+   "options": [
+    "53",
+    "47",
+    "38",
+    "45"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q08_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q08_explain_hi.mp3",
+   "explain_sub": [
+    "₹1: 10³ = 1000",
+    "₹2: 2 × 5⁴ = 1250",
+    "₹5: 5 × 2⁸ = 1280",
+    "Remaining = 4000 − 3530 = 470 → 47 coins of ₹10"
+   ],
+   "key": "हर condition के लिए सबसे छोटी valid amount लो।"
+  },
+  {
+   "n": 9,
+   "answer": 2,
+   "question": "A polygon with a black border gives the number inside raised to the power of its sides. A red border swaps them. The red 7-sided polygon has 3 inside. What comes in place of the question mark?",
+   "options": [
+    "243",
+    "125",
+    "343",
+    "2187"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q09_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q09_explain_hi.mp3",
+   "explain_sub": [
+    "Red border: sides = base, number inside = exponent",
+    "7 sides, 3 inside → 7³",
+    "7 × 7 × 7 = 343"
+   ],
+   "key": "Border का color देखो: black में power = sides, red में base = sides।"
+  },
+  {
+   "n": 10,
+   "answer": 2,
+   "question": "Sam's number is 4 to the power A. Tim's number is B to the power 2. Each applies one rule to maximise their number. What is the difference between their final numbers?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "q_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q10_question_en.mp3",
+   "e_audio": "/home/user/MoneyPrinterTurbo/class8_video/ch2/q10_explain_hi.mp3",
+   "explain_sub": [
+    "Sam: A = 1 → 4^(1/1) = 4",
+    "Tim: B = 9 → 9^(1/2) = 3",
+    "Difference = 4 − 3 = 1"
+   ],
+   "key": "Rule को सही base या exponent पर लगाओ, फिर value को बड़ा रखो।"
+  }
+ ]
+}
